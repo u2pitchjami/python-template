@@ -6,3 +6,4 @@ pytest
 pre-commit
 vulture
 pip-audit
+pip-tools
